@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Publish to Registry
-        uses: elgohr/Publish-Docker-Github-Action@eb53b3ec07136a6ebaed78d8135806da64f7c7e2 # v5
+        uses: elgohr/Publish-Docker-Github-Action@044f6f62c6c32744c806cd392991c251497ddb0c # v5
         with:
           name: edalen/ecs-run
           username: ${{ secrets.DOCKER_USERNAME }}
